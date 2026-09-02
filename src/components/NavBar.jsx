@@ -39,9 +39,10 @@ function DesktopDropdown({ label, links }) {
             key={link.path}
             to={link.path}
             className={({ isActive }) =>
-              `block px-6 py-3 font-label-md text-label-md transition-colors ${isActive
-                ? "text-corporate-red bg-surface-container-low"
-                : "text-on-surface hover:bg-surface-container-low hover:text-corporate-red"
+              `block px-6 py-3 font-label-md text-label-md transition-colors ${
+                isActive
+                  ? "text-corporate-red bg-surface-container-low"
+                  : "text-on-surface hover:bg-surface-container-low hover:text-corporate-red"
               }`
             }
           >
@@ -77,7 +78,8 @@ function MobileDropdown({ id, label, links, openId, setOpenId }) {
               key={link.path}
               to={link.path}
               className={({ isActive }) =>
-                `block py-2 font-label-md text-label-md transition-colors ${isActive ? "text-corporate-red font-semibold" : "text-on-surface hover:text-corporate-red"
+                `block py-2 font-label-md text-label-md transition-colors ${
+                  isActive ? "text-corporate-red font-semibold" : "text-on-surface hover:text-corporate-red"
                 }`
               }
             >
@@ -95,34 +97,37 @@ export default function NavBar() {
   const [openMobileDropdown, setOpenMobileDropdown] = useState(null);
 
   return (
-    <nav className="bg-surface dark:bg-primary-container docked full-width top-0 border-b border-outline-variant dark:border-primary shadow-sm dark:shadow-none fixed z-50 w-full transition-all duration-300">
-      <div className="flex justify-space-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-22 gap-4">
-        <Link to="/" className="flex items-center gap-3 cursor-pointer hover:opacity-80 transition-opacity">
+    // MOBILE-FIRST BASE: fixed top bar, no assumptions about width beyond 100%
+    <nav className="bg-surface dark:bg-primary-container border-b border-outline-variant dark:border-primary shadow-sm dark:shadow-none fixed top-0 z-50 w-full transition-all duration-300">
+      {/* Base height = mobile (h-16). Grows only at md/lg. */}
+      <div className="flex items-center justify-between w-full px-4 md:px-margin-desktop max-w-container-max mx-auto h-16 md:h-20 lg:h-24">
+        {/* Base gap = tight mobile spacing. Widens at sm. */}
+        <Link to="/" className="flex items-center gap-2 sm:gap-3 shrink-0 cursor-pointer hover:opacity-80 transition-opacity">
+          {/* Base logo size = smallest, mobile default. Scales up per breakpoint. */}
           <img
-            className="h-17 w-auto object-contain"
+            className="h-8 sm:h-10 md:h-12 lg:h-16 w-auto object-contain"
             src={logo}
             alt="DOT1 Logo"
           />
-          <div className="hidden md:block border-l border-outline-variant h-8 mx-1" />
-          <div className="hidden lg:block font-headline-lg text-headline-lg font-bold text-primary dark:text-primary-fixed tracking-tight">
-            DOT1 SOLUTIONS PRIVATE LIMITED
-          </div>
+          {/* Divider hidden by default (mobile) — only shown once there's room, at md+ */}
           <div className="hidden md:block border-l border-outline-variant h-8 mx-1" />
           <img
             alt="Andersen Consulting Member"
-            className="h-10 w-auto object-contain"
+            className="h-5 sm:h-6 md:h-8 lg:h-10 w-auto object-contain"
             src={logo1}
           />
         </Link>
 
-        <div className="hidden items-center justify-center ml-3 h-full space-x-8 lg:flex">
+        {/* Desktop nav links: hidden by default (mobile base), shown only at lg+ */}
+        <div className="hidden lg:flex items-center justify-center ml-3 h-full space-x-8">
           <NavLink
             to="/"
             end
             className={({ isActive }) =>
-              `h-full flex items-center font-label-md text-label-md ${isActive
-                ? "text-corporate-red font-bold border-b-2 border-corporate-red"
-                : "text-on-surface dark:text-on-primary font-medium hover:text-corporate-red transition-colors duration-200"
+              `h-full flex items-center font-label-md text-label-md ${
+                isActive
+                  ? "text-corporate-red font-bold border-b-2 border-corporate-red"
+                  : "text-on-surface dark:text-on-primary font-medium hover:text-corporate-red transition-colors duration-200"
               }`
             }
           >
@@ -134,9 +139,10 @@ export default function NavBar() {
           <NavLink
             to="/contact"
             className={({ isActive }) =>
-              `font-label-md text-label-md ${isActive
-                ? "text-corporate-red font-bold"
-                : "text-on-surface dark:text-on-primary font-medium hover:text-corporate-red transition-colors duration-200"
+              `font-label-md text-label-md ${
+                isActive
+                  ? "text-corporate-red font-bold"
+                  : "text-on-surface dark:text-on-primary font-medium hover:text-corporate-red transition-colors duration-200"
               }`
             }
           >
@@ -144,10 +150,11 @@ export default function NavBar() {
           </NavLink>
         </div>
 
-        <div className="flex items-center gap-4">
+        {/* Hamburger: visible by default (mobile base), hidden once desktop nav takes over at lg+ */}
+        <div className="flex items-center gap-4 lg:hidden">
           <button
             aria-label="Toggle Menu"
-            className="flex items-center justify-center text-primary dark:text-on-primary p-2 hover:bg-surface-container-low transition-colors rounded-full lg:hidden"
+            className="flex items-center justify-center text-primary dark:text-on-primary p-2 hover:bg-surface-container-low transition-colors rounded-full"
             onClick={() => setMobileMenuOpen((open) => !open)}
           >
             <span className="material-symbols-outlined text-2xl">
@@ -157,18 +164,20 @@ export default function NavBar() {
         </div>
       </div>
 
+      {/* Mobile dropdown menu: base behavior only, irrelevant at lg+ since hamburger is hidden there */}
       <div
         className="bg-surface w-full border-t border-outline-variant absolute top-full left-0 shadow-lg lg:hidden overflow-hidden transition-[max-height] duration-300 ease-in-out"
         style={{ maxHeight: mobileMenuOpen ? "1000px" : "0px" }}
       >
-        <div className="flex flex-col px-margin-mobile py-4 space-y-2">
+        <div className="flex flex-col px-4 py-4 space-y-2">
           <NavLink
             to="/"
             end
             className={({ isActive }) =>
-              `block py-3 font-label-md text-label-md pl-4 ${isActive
-                ? "text-corporate-red font-bold border-l-4 border-corporate-red bg-surface-container-low"
-                : "text-on-surface font-medium hover:text-corporate-red"
+              `block py-3 font-label-md text-label-md pl-4 ${
+                isActive
+                  ? "text-corporate-red font-bold border-l-4 border-corporate-red bg-surface-container-low"
+                  : "text-on-surface font-medium hover:text-corporate-red"
               }`
             }
           >
@@ -198,7 +207,8 @@ export default function NavBar() {
           <NavLink
             to="/contact"
             className={({ isActive }) =>
-              `block py-3 font-label-md text-label-md pl-4 ${isActive ? "text-corporate-red font-bold" : "text-on-surface font-medium hover:text-corporate-red"
+              `block py-3 font-label-md text-label-md pl-4 ${
+                isActive ? "text-corporate-red font-bold" : "text-on-surface font-medium hover:text-corporate-red"
               }`
             }
           >
