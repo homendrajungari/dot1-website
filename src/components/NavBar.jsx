@@ -1,5 +1,7 @@
 import { useState } from "react";
 import { NavLink, Link } from "react-router-dom";
+import logo from "../assets/img/Dot1-logo.png";
+import logo1 from "../assets/img/anderson-logo.png";
 
 const SERVICES_LINKS = [
   { label: "SAP", path: "/services/sap" },
@@ -37,10 +39,9 @@ function DesktopDropdown({ label, links }) {
             key={link.path}
             to={link.path}
             className={({ isActive }) =>
-              `block px-6 py-3 font-label-md text-label-md transition-colors ${
-                isActive
-                  ? "text-corporate-red bg-surface-container-low"
-                  : "text-on-surface hover:bg-surface-container-low hover:text-corporate-red"
+              `block px-6 py-3 font-label-md text-label-md transition-colors ${isActive
+                ? "text-corporate-red bg-surface-container-low"
+                : "text-on-surface hover:bg-surface-container-low hover:text-corporate-red"
               }`
             }
           >
@@ -76,8 +77,7 @@ function MobileDropdown({ id, label, links, openId, setOpenId }) {
               key={link.path}
               to={link.path}
               className={({ isActive }) =>
-                `block py-2 font-label-md text-label-md transition-colors ${
-                  isActive ? "text-corporate-red font-semibold" : "text-on-surface hover:text-corporate-red"
+                `block py-2 font-label-md text-label-md transition-colors ${isActive ? "text-corporate-red font-semibold" : "text-on-surface hover:text-corporate-red"
                 }`
               }
             >
@@ -96,34 +96,33 @@ export default function NavBar() {
 
   return (
     <nav className="bg-surface dark:bg-primary-container docked full-width top-0 border-b border-outline-variant dark:border-primary shadow-sm dark:shadow-none fixed z-50 w-full transition-all duration-300">
-      <div className="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
-        <Link to="/" className="flex items-center gap-4 cursor-pointer hover:opacity-80 transition-opacity">
+      <div className="flex justify-space-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-22 gap-4">
+        <Link to="/" className="flex items-center gap-3 cursor-pointer hover:opacity-80 transition-opacity">
           <img
+            className="h-17 w-auto object-contain"
+            src={logo}
             alt="DOT1 Logo"
-            className="h-12 w-auto object-contain"
-            src="https://lh3.googleusercontent.com/aida/AEtjO1Umap1hl58s6xhdv91zuuANQ7rdRQkBMHW5DKYkF5g9DFxnXhlfVcDgRaarVNyd4Cnu0ymk1IuW_IgkvYoaPctdQw_PNLkkGNrsl2F-_RKBIFGP_gwFh9nR5cv-KG3QJ9FADshy23flZHxy2uB1sOUKJptfA8uUYqhq1_-Axf_wORTadRk2r3LRI5_A8RVZ2aWZdAfnyTWCeED5ZuSJL2HrPbhumtMJDLctcwfugWtwyHRX_msB7Vc4qSA6"
           />
-          <div className="hidden md:block border-l border-outline-variant h-8 mx-2" />
+          <div className="hidden md:block border-l border-outline-variant h-8 mx-1" />
           <div className="hidden lg:block font-headline-lg text-headline-lg font-bold text-primary dark:text-primary-fixed tracking-tight">
-            DOT1 Solutions
+            DOT1 SOLUTIONS PRIVATE LIMITED
           </div>
-          <div className="hidden md:block border-l border-outline-variant h-8 mx-2" />
+          <div className="hidden md:block border-l border-outline-variant h-8 mx-1" />
           <img
             alt="Andersen Consulting Member"
-            className="h-8 w-auto object-contain"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwM3kd39-2LTX1f4izDX3eq2jF5HcV3rXms4o5JFF3Db9XN6D6uoMCLTpFRC7hHzXYqGZNMWbDpMz0b_nz71kDimPuCI1oyd4dvPB4A3E4BT1_SpyytZNQ-Dux2qSrzLtLpwIz8SfhVEyaqp3f_CaJyj4LVVHEQ07AM2E3pTSzfiyMFoAcR1IKHh1j8owzePi_rUND5FnYeNeRnu5gpRlycsY_K97_efhsSRKHLdjEn5uvfFHe-VuuekFKcxHds6_GHlc"
+            className="h-10 w-auto object-contain"
+            src={logo1}
           />
         </Link>
 
-        <div className="hidden items-center h-full space-x-8 lg:flex">
+        <div className="hidden items-center justify-center ml-3 h-full space-x-8 lg:flex">
           <NavLink
             to="/"
             end
             className={({ isActive }) =>
-              `h-full flex items-center font-label-md text-label-md ${
-                isActive
-                  ? "text-corporate-red font-bold border-b-2 border-corporate-red"
-                  : "text-on-surface dark:text-on-primary font-medium hover:text-corporate-red transition-colors duration-200"
+              `h-full flex items-center font-label-md text-label-md ${isActive
+                ? "text-corporate-red font-bold border-b-2 border-corporate-red"
+                : "text-on-surface dark:text-on-primary font-medium hover:text-corporate-red transition-colors duration-200"
               }`
             }
           >
@@ -135,10 +134,9 @@ export default function NavBar() {
           <NavLink
             to="/contact"
             className={({ isActive }) =>
-              `font-label-md text-label-md ${
-                isActive
-                  ? "text-corporate-red font-bold"
-                  : "text-on-surface dark:text-on-primary font-medium hover:text-corporate-red transition-colors duration-200"
+              `font-label-md text-label-md ${isActive
+                ? "text-corporate-red font-bold"
+                : "text-on-surface dark:text-on-primary font-medium hover:text-corporate-red transition-colors duration-200"
               }`
             }
           >
@@ -168,10 +166,9 @@ export default function NavBar() {
             to="/"
             end
             className={({ isActive }) =>
-              `block py-3 font-label-md text-label-md pl-4 ${
-                isActive
-                  ? "text-corporate-red font-bold border-l-4 border-corporate-red bg-surface-container-low"
-                  : "text-on-surface font-medium hover:text-corporate-red"
+              `block py-3 font-label-md text-label-md pl-4 ${isActive
+                ? "text-corporate-red font-bold border-l-4 border-corporate-red bg-surface-container-low"
+                : "text-on-surface font-medium hover:text-corporate-red"
               }`
             }
           >
@@ -201,8 +198,7 @@ export default function NavBar() {
           <NavLink
             to="/contact"
             className={({ isActive }) =>
-              `block py-3 font-label-md text-label-md pl-4 ${
-                isActive ? "text-corporate-red font-bold" : "text-on-surface font-medium hover:text-corporate-red"
+              `block py-3 font-label-md text-label-md pl-4 ${isActive ? "text-corporate-red font-bold" : "text-on-surface font-medium hover:text-corporate-red"
               }`
             }
           >
