@@ -39,10 +39,9 @@ function DesktopDropdown({ label, links }) {
             key={link.path}
             to={link.path}
             className={({ isActive }) =>
-              `block px-6 py-3 font-label-md text-label-md transition-colors ${
-                isActive
-                  ? "text-corporate-red bg-surface-container-low"
-                  : "text-on-surface hover:bg-surface-container-low hover:text-corporate-red"
+              `block px-6 py-3 font-label-md text-label-md transition-colors ${isActive
+                ? "text-corporate-red bg-surface-container-low"
+                : "text-on-surface hover:bg-surface-container-low hover:text-corporate-red"
               }`
             }
           >
@@ -78,8 +77,7 @@ function MobileDropdown({ id, label, links, openId, setOpenId }) {
               key={link.path}
               to={link.path}
               className={({ isActive }) =>
-                `block py-2 font-label-md text-label-md transition-colors ${
-                  isActive ? "text-corporate-red font-semibold" : "text-on-surface hover:text-corporate-red"
+                `block py-2 font-label-md text-label-md transition-colors ${isActive ? "text-corporate-red font-semibold" : "text-on-surface hover:text-corporate-red"
                 }`
               }
             >
@@ -124,10 +122,9 @@ export default function NavBar() {
             to="/"
             end
             className={({ isActive }) =>
-              `h-full flex items-center font-label-md text-label-md ${
-                isActive
-                  ? "text-corporate-red font-bold border-b-2 border-corporate-red"
-                  : "text-on-surface dark:text-on-primary font-medium hover:text-corporate-red transition-colors duration-200"
+              `h-full flex items-center font-label-md text-label-md ${isActive
+                ? "text-corporate-red font-bold border-b-2 border-corporate-red"
+                : "text-on-surface dark:text-on-primary font-medium hover:text-corporate-red transition-colors duration-200"
               }`
             }
           >
@@ -139,10 +136,9 @@ export default function NavBar() {
           <NavLink
             to="/contact"
             className={({ isActive }) =>
-              `font-label-md text-label-md ${
-                isActive
-                  ? "text-corporate-red font-bold"
-                  : "text-on-surface dark:text-on-primary font-medium hover:text-corporate-red transition-colors duration-200"
+              `font-label-md text-label-md ${isActive
+                ? "text-corporate-red font-bold"
+                : "text-on-surface dark:text-on-primary font-medium hover:text-corporate-red transition-colors duration-200"
               }`
             }
           >
@@ -174,10 +170,9 @@ export default function NavBar() {
             to="/"
             end
             className={({ isActive }) =>
-              `block py-3 font-label-md text-label-md pl-4 ${
-                isActive
-                  ? "text-corporate-red font-bold border-l-4 border-corporate-red bg-surface-container-low"
-                  : "text-on-surface font-medium hover:text-corporate-red"
+              `block py-3 font-label-md text-label-md pl-4 ${isActive
+                ? "text-corporate-red font-bold border-l-4 border-corporate-red bg-surface-container-low"
+                : "text-on-surface font-medium hover:text-corporate-red"
               }`
             }
           >
@@ -207,8 +202,7 @@ export default function NavBar() {
           <NavLink
             to="/contact"
             className={({ isActive }) =>
-              `block py-3 font-label-md text-label-md pl-4 ${
-                isActive ? "text-corporate-red font-bold" : "text-on-surface font-medium hover:text-corporate-red"
+              `block py-3 font-label-md text-label-md pl-4 ${isActive ? "text-corporate-red font-bold" : "text-on-surface font-medium hover:text-corporate-red"
               }`
             }
           >
