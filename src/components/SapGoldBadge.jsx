@@ -31,19 +31,19 @@ export default function SapGoldBadge({ contactOpen }) {
   return (
     <aside
       ref={wrapperRef}
-      className={`fixed right-6 z-[990] select-auto animate-pop-in bottom-20 sm:bottom-24 transition-all duration-300 ${
-        contactOpen ? "opacity-40 scale-95 pointer-events-none z-[10]" : "opacity-100 scale-100"
+      className={`fixed right-6 z-990 select-auto animate-pop-in bottom-20 sm:bottom-24 transition-all duration-300 ${
+        contactOpen ? "opacity-40 scale-95 pointer-events-none z-10" : "opacity-100 scale-100"
       }`}
     >
       {/* Expanded Card */}
       <div
-        className={`absolute right-0 bottom-full mb-3 w-[330px] sm:w-[370px] max-w-[calc(100vw-2rem)] glass-surface  rounded-2xl shadow-popover p-5 text-white transition-all duration-300 origin-bottom-right z-50 transform ${
+        className={`absolute right-0 bottom-full mb-3 w-82.5 sm:w-92.5 max-w-[calc(100vw-2rem)] glass-surface  rounded-2xl shadow-popover p-5 text-white transition-all duration-300 origin-bottom-right z-50 transform ${
           isOpen ? "opacity-100 scale-100" : "opacity-0 scale-95 pointer-events-none"
         }`}
       >
         <div className="flex items-start justify-between border-b border-slate-700/60 pb-3 mb-3.5">
           <div className="flex items-center gap-2.5">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#008FD3] to-[#005B94] p-1.5 flex items-center justify-center shadow-md">
+            <div className="w-10 h-10 rounded-xl bg-linear-to-br from-[#008FD3] to-[#005B94] p-1.5 flex items-center justify-center shadow-md">
               <svg className="w-full h-full text-white" viewBox="0 0 72 36" fill="currentColor">
                 <path d="M27.2 0H0v36h27.2c10 0 17.6-6.6 17.6-18S37.2 0 27.2 0zm-5.7 26.6H9.1V9.4h12.4c4.6 0 8.1 3.2 8.1 8.6s-3.5 8.6-8.1 8.6zM72 0H44.8v36H72c10 0 17.6-6.6 17.6-18S82 0 72 0zm-5.7 26.6H53.9V9.4h12.4c4.6 0 8.1 3.2 8.1 8.6s-3.5 8.6-8.1 8.6z" />
               </svg>
@@ -113,7 +113,7 @@ export default function SapGoldBadge({ contactOpen }) {
 
       {/* Small round icon trigger */}
       <div className="relative group">
-        <div className="absolute -inset-1 rounded-full bg-gradient-to-r from-amber-500/30 via-badge-accentRed/20 to-sky-500/20 blur-md opacity-70 group-hover:opacity-100 transition duration-500 group-hover:scale-105 pointer-events-none" />
+        <div className="absolute -inset-1 rounded-full bg-linear-to-r from-amber-500/30 via-badge-accentRed/20 to-sky-500/20 blur-md opacity-70 group-hover:opacity-100 transition duration-500 group-hover:scale-105 pointer-events-none" />
 
         <button
           type="button"
@@ -126,7 +126,7 @@ export default function SapGoldBadge({ contactOpen }) {
           }}
           className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full glass-surface gold-gradient-border flex items-center justify-center shadow-premium-float hover:shadow-gold-glow transition-all duration-300 hover:-translate-y-1 hover:border-amber-400/50 active:scale-95 group focus:outline-none focus:ring-2 focus:ring-amber-400/60 overflow-hidden"
         >
-          <div className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/10 to-transparent group-hover:animate-shimmer pointer-events-none" />
+          <div className="absolute inset-0 -translate-x-full bg-linear-to-r from-transparent via-white/10 to-transparent group-hover:animate-shimmer pointer-events-none" />
 
           {isOpen ? (
             <span className="material-symbols-outlined text-white text-lg">close</span>

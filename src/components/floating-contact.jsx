@@ -29,8 +29,8 @@ export default function FloatingContact({ isOpen, setIsOpen }) {
         >
             {/* Expanded Card */}
             {isOpen && (
-                <div className="z-[1000] w-[calc(100vw-2rem)] max-w-sm sm:w-[380px] mb-3 transition-all duration-300 transform origin-bottom-right opacity-100 scale-100 glass-panel rounded-2xl border border-slate-700/70 shadow-2xl overflow-hidden bg-slate-900/95 backdrop-blur-xl">
-                    <div className="relative bg-gradient-to-r from-slate-900 via-brand-surface to-slate-900 p-5 border-b border-white/10">
+                <div className="z-1000 w-[calc(100vw-2rem)] max-w-sm sm:w-95 mb-3 transition-all duration-300 transform origin-bottom-right opacity-100 scale-100 glass-panel rounded-2xl border border-slate-700/70 shadow-2xl overflow-hidden bg-slate-900/95 backdrop-blur-xl">
+                    <div className="relative bg-linear-to-r from-slate-900 via-brand-surface to-slate-900 p-5 border-b border-white/10">
                         <div className="flex items-start justify-between">
                             <div className="space-y-1">
                                 <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-[11px] font-semibold uppercase tracking-wider bg-red-500/10 text-red-400 border border-red-500/20">
@@ -107,7 +107,7 @@ export default function FloatingContact({ isOpen, setIsOpen }) {
 
                         <Link
                             to="/contact"
-                            className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-red-600 to-red-700 hover:from-red-500 hover:to-red-600 text-white font-medium text-xs tracking-wide shadow-lg shadow-red-900/30 transition-all duration-200 active:scale-[0.98]"
+                            className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-linear-to-r from-red-600 to-red-700 hover:from-red-500 hover:to-red-600 text-white font-medium text-xs tracking-wide shadow-lg shadow-red-900/30 transition-all duration-200 active:scale-[0.98]"
                         >
                             <span>Schedule Consultation / Full Inquiry</span>
                             <i className="fa-solid fa-arrow-right text-[11px]" />
@@ -119,7 +119,7 @@ export default function FloatingContact({ isOpen, setIsOpen }) {
 
             {/* Small round icon trigger */}
             <div className="relative group">
-                <div className="absolute -inset-1 rounded-full bg-gradient-to-r from-red-600 to-amber-600 opacity-60 blur-md group-hover:opacity-100 transition duration-300 animate-pulse" />
+                <div className="absolute -inset-1 rounded-full bg-linear-to-r from-red-600 to-amber-600 opacity-60 blur-md group-hover:opacity-100 transition duration-300 animate-pulse" />
                 <button
                     onClick={() => setIsOpen((open) => !open)}
                     aria-expanded={isOpen}
