@@ -113,6 +113,15 @@
   --text-label-md--line-height: 20px;
   --text-label-md--letter-spacing: 0.05em;
   --text-label-md--font-weight: 600;
+
+
+  --color-brand-navy: #0B1528;
+  --color-brand-surface: #111E36;
+  --color-brand-accent: #B91C1C;
+  --color-brand-gold: #C59B27;
+  --color-brand-blue: #2563EB;
+
+  --font-mono: "JetBrains Mono", monospace;
 }
 
 .rounded {
@@ -133,4 +142,52 @@
   display: block;
   opacity: 1;
   transform: translateY(0);
+}
+
+@keyframes subtlePulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(185, 28, 28, 0.4);
+  }
+
+  50% {
+    transform: scale(1.02);
+    box-shadow: 0 0 0 8px rgba(185, 28, 28, 0);
+  }
+}
+
+@keyframes floatGentle {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-float {
+  animation: floatGentle 4s ease-in-out infinite;
+}
+
+.glass-panel {
+  background: rgba(15, 23, 42, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.glass-btn {
+  background: linear-gradient(135deg, #0f1f3d 0%, #0b1528 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 12px 30px -4px rgba(0, 0, 0, 0.5), 0 4px 12px rgba(185, 28, 28, 0.2);
+}
+
+.glass-btn:hover {
+  border-color: rgba(220, 38, 38, 0.6);
+  box-shadow: 0 16px 36px -4px rgba(185, 28, 28, 0.35), 0 8px 16px rgba(0, 0, 0, 0.4);
 }

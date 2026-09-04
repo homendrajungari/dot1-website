@@ -98,12 +98,12 @@ export default function NavBar() {
     // MOBILE-FIRST BASE: fixed top bar, no assumptions about width beyond 100%
     <nav className="bg-surface dark:bg-primary-container border-b border-outline-variant dark:border-primary shadow-sm dark:shadow-none fixed top-0 z-50 w-full transition-all duration-300">
       {/* Base height = mobile (h-16). Grows only at md/lg. */}
-      <div className="flex items-center justify-between w-full px-4 md:px-margin-desktop max-w-container-max mx-auto h-16 md:h-20 lg:h-24">
+      <div className="flex items-center justify-between w-full px-4 md:px-margin-desktop max-w-container-max mx-auto h-16 md:h-20 lg:h-22">
         {/* Base gap = tight mobile spacing. Widens at sm. */}
         <Link to="/" className="flex items-center gap-2 sm:gap-3 shrink-0 cursor-pointer hover:opacity-80 transition-opacity">
           {/* Base logo size = smallest, mobile default. Scales up per breakpoint. */}
           <img
-            className="h-8 sm:h-10 md:h-12 lg:h-16 w-auto object-contain"
+            className="h-10 sm:h-12 md:h-14 lg:h-16 w-auto object-contain"
             src={logo}
             alt="DOT1 Logo"
           />
@@ -111,7 +111,7 @@ export default function NavBar() {
           <div className="hidden md:block border-l border-outline-variant h-8 mx-1" />
           <img
             alt="Andersen Consulting Member"
-            className="h-5 sm:h-6 md:h-8 lg:h-10 w-auto object-contain"
+            className="h-6 sm:h-8 md:h-8 lg:h-10 w-auto object-contain"
             src={logo1}
           />
         </Link>
