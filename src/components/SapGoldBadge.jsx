@@ -23,15 +23,11 @@ export default function SapGoldBadge({ contactOpen }) {
     return () => document.removeEventListener("keydown", handleEscape);
   }, []);
 
-  // Close this badge's own popover whenever Contact opens
-  useEffect(() => {
-    if (contactOpen) setIsOpen(false);
-  }, [contactOpen]);
 
   return (
     <aside
       ref={wrapperRef}
-      className={`fixed right-6 z-990 select-auto animate-pop-in bottom-20 sm:bottom-24 transition-all duration-300 ${
+      className={`fixed right-6 ${contactOpen ? "z-10" : "z-990"} select-auto animate-pop-in bottom-20 sm:bottom-24 transition-all duration-300 ${
         contactOpen ? "opacity-40 scale-95 pointer-events-none z-10" : "opacity-100 scale-100"
       }`}
     >
