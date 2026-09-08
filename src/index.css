@@ -137,6 +137,118 @@
   --shadow-gold-glow: 0 0 25px -5px rgba(245, 158, 11, 0.35);
   --shadow-premium-float: 0 20px 40px -10px rgba(7, 14, 26, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.12);
   --shadow-popover: 0 25px 50px -12px rgba(2, 6, 23, 0.85), 0 0 0 1px rgba(245, 158, 11, 0.25);
+
+
+  --color-surface-container-highest: #e4e2e5;
+  --color-secondary-fixed: #ffe178;
+  --color-on-primary-fixed: #0a1b39;
+  --color-surface-container-low: #f5f3f6;
+  --color-inverse-surface: #303033;
+  --color-on-secondary-container: #745f00;
+  --color-on-primary-container: #7887ab;
+  --color-tertiary-container: #331900;
+  --color-on-surface-variant: #45474e;
+  --color-primary: #00071b;
+  --color-surface-variant: #e4e2e5;
+  --color-surface-dim: #dbd9dc;
+  --color-on-tertiary-fixed: #2d1600;
+  --color-inverse-primary: #b7c6ed;
+  --color-secondary-fixed-dim: #e6c446;
+  --color-outline-variant: #c5c6ce;
+  --color-tertiary: #100500;
+  --color-on-primary: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-secondary: #ffffff;
+  --color-on-error: #ffffff;
+  --color-on-tertiary-fixed-variant: #613f1f;
+  --color-secondary-container: #fdda5a;
+  --color-on-surface: #1b1b1e;
+  --color-primary-fixed: #d8e2ff;
+  --color-surface: #fbf8fc;
+  --color-surface-container: #efedf0;
+  --color-outline: #75777e;
+  --color-surface-bright: #fbf8fc;
+  --color-on-primary-fixed-variant: #384667;
+  --color-surface-tint: #505e80;
+  --color-secondary: #715d00;
+  --color-on-secondary-fixed-variant: #554500;
+  --color-primary-container: #0f1f3d;
+  --color-deep-navy: #0A1424;
+  --color-corporate-red: #9E1B1B;
+  --color-on-tertiary: #ffffff;
+  --color-primary-fixed-dim: #b7c6ed;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-error-container: #93000a;
+  --color-tertiary-fixed: #ffdcc0;
+  --color-surface-container-high: #eae7ea;
+  --color-surface-muted: #F4F6F8;
+  --color-on-secondary-fixed: #231b00;
+  --color-tertiary-fixed-dim: #eebd93;
+  --color-inverse-on-surface: #f2f0f3;
+  --color-background: #fbf8fc;
+  --color-on-background: #1b1b1e;
+  --color-error: #ba1a1a;
+  --color-on-tertiary-container: #a97f59;
+
+  /* Border radius (overrides default scale) */
+  --radius: 0.125rem;
+  /* bare `rounded` */
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+
+  /* Spacing tokens (also feed max-w-*, px-*, py-*, etc.) */
+  --spacing-gutter: 24px;
+  --spacing-margin-desktop: 80px;
+  --spacing-base: 8px;
+  --spacing-margin-mobile: 20px;
+  --spacing-container-max: 1280px;
+
+  /* Font families */
+  --font-headline-lg: "Hanken Grotesk", sans-serif;
+  --font-headline-lg-mobile: "Hanken Grotesk", sans-serif;
+  --font-body-md: "Inter", sans-serif;
+  --font-body-lg: "Inter", sans-serif;
+  --font-display-lg: "Hanken Grotesk", sans-serif;
+  --font-headline-xl: "Hanken Grotesk", sans-serif;
+  --font-label-md: "Inter", sans-serif;
+  --font-label-sm: "Inter", sans-serif;
+
+  /* Font sizes (v4 lets you attach line-height/weight/letter-spacing per size) */
+  --text-headline-lg: 32px;
+  --text-headline-lg--line-height: 40px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 36px;
+  --text-headline-lg-mobile--font-weight: 600;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--font-weight: 400;
+
+  --text-display-lg: 64px;
+  --text-display-lg--line-height: 72px;
+  --text-display-lg--letter-spacing: -0.02em;
+  --text-display-lg--font-weight: 700;
+
+  --text-headline-xl: 48px;
+  --text-headline-xl--line-height: 56px;
+  --text-headline-xl--letter-spacing: -0.01em;
+  --text-headline-xl--font-weight: 600;
+
+  --text-label-md: 14px;
+  --text-label-md--line-height: 20px;
+  --text-label-md--letter-spacing: 0.05em;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--font-weight: 500;
 }
 
 .rounded {
@@ -282,4 +394,122 @@
   -webkit-mask-composite: xor;
   mask-composite: exclude;
   pointer-events: none;
+}
+
+.hero-glow-grid {
+  background-image: radial-gradient(rgba(183, 198, 237, 0.22) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.institutional-shadow {
+  box-shadow: 0px 4px 20px rgba(15, 31, 61, 0.05);
+}
+
+.institutional-shadow-hover:hover {
+  box-shadow: 0px 10px 30px rgba(15, 31, 61, 0.09);
+  transform: translateY(-2px);
+}
+
+.dark-popup .leaflet-popup-content-wrapper {
+  background: rgba(10, 20, 36, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  padding: 0;
+  color: #ffffff;
+}
+
+.dark-popup .leaflet-popup-tip {
+  background: rgba(10, 20, 36, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.dark-popup .leaflet-popup-content {
+  margin: 12px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.pulse-marker-pin {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #e6c446;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 12px #ffe178, 0 0 4px #e6c446;
+  position: relative;
+}
+
+.pulse-marker-pin::after {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: -6px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #e6c446;
+  opacity: 0.8;
+  animation: map-pulse 2s infinite ease-out;
+}
+
+@keyframes map-pulse {
+  0% {
+    transform: scale(0.6);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+.hero_custom__video_button {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero_custom__video_button:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(1.06);
+}
+
+#hero-constellation-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Inverts ONLY the raster tile imagery to fake a dark basemap using
+   free OpenStreetMap tiles — markers, popups, and controls are in
+   separate Leaflet panes, so they're untouched by this filter. */
+.dark-tile-map .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(200deg) brightness(0.95) contrast(0.9) saturate(0.25);
+}
+
+/* Restyle the zoom control to match the dark theme instead of
+   Leaflet's default white/light control skin */
+.dark-tile-map .leaflet-control-zoom a {
+  background-color: rgba(15, 23, 42, 0.9);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+.dark-tile-map .leaflet-control-zoom a:hover {
+  background-color: rgba(30, 41, 59, 0.95);
+}
+
+/* Keep the required OSM attribution readable but unobtrusive on dark */
+.dark-tile-map .leaflet-control-attribution {
+  background-color: rgba(15, 23, 42, 0.7) !important;
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.dark-tile-map .leaflet-control-attribution a {
+  color: rgba(147, 197, 253, 0.9) !important;
 }

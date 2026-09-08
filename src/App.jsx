@@ -3,7 +3,11 @@ import NavBar from './components/NavBar'
 import Footer from './components/footer'
 import FloatingContact from './components/floating-contact'
 import SapGoldBadge from './components/SapGoldBadge'
+import Home from './pages/Home'
 import { useState } from 'react'
+import { Routes, Route } from 'react-router-dom'
+import SapServices from './pages/services/SapServices'
+import NotFound from './pages/NotFound'
 
 function App() {
   const [contactOpen, setContactOpen] = useState(false);
@@ -12,6 +16,15 @@ function App() {
     <>
       <div className="flex flex-col min-h-screen bg-surface">
         <NavBar />
+
+        <main className="flex-1 flex flex-col">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/services/sap" element={<SapServices />} />
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </main>
+
 
         <SapGoldBadge contactOpen={contactOpen} />
         <FloatingContact isOpen={contactOpen} setIsOpen={setContactOpen} />

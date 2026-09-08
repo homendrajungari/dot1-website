@@ -96,9 +96,9 @@ export default function NavBar() {
 
   return (
     // MOBILE-FIRST BASE: fixed top bar, no assumptions about width beyond 100%
-    <nav className="bg-surface dark:bg-primary-container border-b border-outline-variant dark:border-primary shadow-sm dark:shadow-none fixed top-0 z-50 w-full transition-all duration-300">
+    <nav className="bg-surface dark:bg-primary-container border-b border-outline-variant dark:border-primary shadow-sm dark:shadow-none sticky top-0 z-50 w-full transition-all duration-300">
       {/* Base height = mobile (h-16). Grows only at md/lg. */}
-      <div className="flex items-center justify-between w-full px-4 md:px-margin-desktop max-w-container-max mx-auto h-16 md:h-20 lg:h-22">
+      <div className="flex items-center justify-between w-full px-4 md:px-margin-desktop max-w-container-max mx-auto h-16 md:h-18">
         {/* Base gap = tight mobile spacing. Widens at sm. */}
         <Link to="/" className="flex items-center gap-2 sm:gap-3 shrink-0 cursor-pointer hover:opacity-80 transition-opacity">
           {/* Base logo size = smallest, mobile default. Scales up per breakpoint. */}
