@@ -7,6 +7,7 @@ import Home from './pages/Home'
 import { useState } from 'react'
 import { Routes, Route } from 'react-router-dom'
 import SapServices from './pages/services/SapServices'
+import UkgServicesPage from './pages/services/UkgServicesPage'
 import NotFound from './pages/NotFound'
 
 function App() {
@@ -22,6 +23,7 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/services/sap" element={<SapServices />} />
             <Route path="*" element={<NotFound />} />
+            <Route path="/services/ukg" element={<UkgServicesPage />} />
           </Routes>
         </main>
 

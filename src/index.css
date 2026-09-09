@@ -189,6 +189,18 @@
   --color-on-background: #1b1b1e;
   --color-error: #ba1a1a;
   --color-on-tertiary-container: #a97f59;
+  --color-brand-navy: #0A192F;
+  --color-brand-deep: #071120;
+  --color-brand-teal: #005151;
+  --color-brand-bright-teal: #00A3A6;
+  --color-brand-gold: #C28B28;
+  --color-brand-gold-dark: #998308;
+  --color-brand-crimson: #9B1B30;
+  --color-brand-slate: #64748B;
+  --color-brand-border: #E2E8F0;
+  --color-brand-bg-light: #F8FAFC;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
 
   /* Border radius (overrides default scale) */
   --radius: 0.125rem;
@@ -512,4 +524,13 @@
 
 .dark-tile-map .leaflet-control-attribution a {
   color: rgba(147, 197, 253, 0.9) !important;
+}
+
+.executive-card {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.executive-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 35px -10px rgba(10, 25, 47, 0.08), 0 8px 16px -6px rgba(0, 81, 81, 0.06);
 }
