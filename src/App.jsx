@@ -9,6 +9,7 @@ import { Routes, Route } from 'react-router-dom'
 import SapServices from './pages/services/SapServices'
 import UkgServicesPage from './pages/services/UkgServicesPage'
 import NotFound from './pages/NotFound'
+import ProductSuitePage from './pages/services/ProductSuitePage'
 
 function App() {
   const [contactOpen, setContactOpen] = useState(false);
@@ -22,8 +23,9 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/services/sap" element={<SapServices />} />
-            <Route path="*" element={<NotFound />} />
+            <Route path="/services/product-suite" element={<ProductSuitePage />} />
             <Route path="/services/ukg" element={<UkgServicesPage />} />
+            <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
 
