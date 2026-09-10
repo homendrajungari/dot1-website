@@ -199,6 +199,22 @@
   --color-brand-slate: #64748B;
   --color-brand-border: #E2E8F0;
   --color-brand-bg-light: #F8FAFC;
+  --color-brand-navy: #041727;
+  --color-brand-midnight: #001326;
+  --color-brand-deep: #0a1d33;
+  --color-brand-blue: #005fcc;
+  --color-brand-cobalt: #0047a0;
+  --color-brand-sky: #0078ff;
+  --color-brand-red: #991c1e;
+  --color-brand-crimson: #7e1214;
+  --color-brand-gold: #f5a623;
+  --color-brand-surface: #fbf8fc;
+  --color-brand-container: #f5f3f6;
+  --color-brand-slate: #475569;
+  --color-brand-border: #e2e8f0;
+  --color-brand-muted: #f8fafc;
+
+  --font-display: "Space Grotesk", sans-serif;
 
   --font-display: "Plus Jakarta Sans", sans-serif;
 
@@ -533,4 +549,21 @@
 .executive-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 20px 35px -10px rgba(10, 25, 47, 0.08), 0 8px 16px -6px rgba(0, 81, 81, 0.06);
+}
+
+
+.editorial-grid {
+  background-size: 32px 32px;
+  background-image:
+    linear-gradient(to right, rgba(0, 35, 75, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 35, 75, 0.035) 1px, transparent 1px);
+}
+
+.hud-backdrop {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.red-accent-rule {
+  background: linear-gradient(90deg, #991c1e 0%, rgba(153, 28, 30, 0.2) 80%, transparent 100%);
 }

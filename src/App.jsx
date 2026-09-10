@@ -10,6 +10,7 @@ import SapServices from './pages/services/SapServices'
 import UkgServicesPage from './pages/services/UkgServicesPage'
 import NotFound from './pages/NotFound'
 import ProductSuitePage from './pages/services/ProductSuitePage'
+import DigitalTransformationCloudPage from './pages/services/DigitalTransformationCloudPage'
 
 function App() {
   const [contactOpen, setContactOpen] = useState(false);
@@ -25,6 +26,7 @@ function App() {
             <Route path="/services/sap" element={<SapServices />} />
             <Route path="/services/product-suite" element={<ProductSuitePage />} />
             <Route path="/services/ukg" element={<UkgServicesPage />} />
+            <Route path="/services/digital-transformation" element={<DigitalTransformationCloudPage />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
