@@ -213,6 +213,18 @@
   --color-brand-slate: #475569;
   --color-brand-border: #e2e8f0;
   --color-brand-muted: #f8fafc;
+  --color-retail-navy: #0F1F3D;
+  --color-retail-dark: #0A1428;
+  --color-retail-slate: #1E293B;
+  --color-retail-blue: #1E3A8A;
+  --color-retail-accent: #2563EB;
+  --color-retail-red: #C22026;
+  --color-retail-burgundy: #8B1419;
+  --color-retail-gold: #D97706;
+  --color-retail-light: #F8FAFC;
+  --color-retail-border: #E2E8F0;
+
+  --font-display: "Space Grotesk", "Hanken Grotesk", sans-serif;
 
   --font-display: "Space Grotesk", sans-serif;
 

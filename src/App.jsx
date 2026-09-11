@@ -12,6 +12,8 @@ import NotFound from './pages/NotFound'
 import ProductSuitePage from './pages/services/ProductSuitePage'
 import DigitalTransformationCloudPage from './pages/services/DigitalTransformationCloudPage'
 import ManagementConsultingPage from './pages/services/ManagementConsultingPage'
+import MediaEntertainmentPage from './pages/industries/MediaEntertainmentPage'
+import RetailPage from './pages/industries/RetailPage'
 
 function App() {
   const [contactOpen, setContactOpen] = useState(false);
@@ -29,6 +31,8 @@ function App() {
             <Route path="/services/ukg" element={<UkgServicesPage />} />
             <Route path="/services/digital-transformation" element={<DigitalTransformationCloudPage />} />
             <Route path="/services/management-consulting" element={<ManagementConsultingPage />} />
+            <Route path="/industries/media" element={<MediaEntertainmentPage />} />
+            <Route path="/industries/retail" element={<RetailPage />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
