@@ -30,7 +30,7 @@ export default function FloatingContact({ isOpen, setIsOpen }) {
             {/* Expanded Card */}
             {isOpen && (
                 <div className="z-1000 w-[calc(100vw-2rem)] max-w-sm sm:w-95 mb-3 transition-all duration-300 transform origin-bottom-right opacity-100 scale-100 glass-panel rounded-2xl border border-slate-700/70 shadow-2xl overflow-hidden bg-slate-900/95 backdrop-blur-xl">
-                    <div className="relative bg-linear-to-r from-slate-900 via-brand-surface to-slate-900 p-5 border-b border-white/10">
+                    <div className="relative  via-brand-surface  p-5 border-b border-white/10">
                         <div className="flex items-start justify-between">
                             <div className="space-y-1">
                                 <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-[11px] font-semibold uppercase tracking-wider bg-red-500/10 text-red-400 border border-red-500/20">
