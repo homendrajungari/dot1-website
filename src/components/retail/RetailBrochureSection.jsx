@@ -3,7 +3,7 @@ const RETAIL_BROCHURE_PATH = "/assets/pdfs/DOT1_Member firm of Andersen Consulti
 export default function RetailBrochureSection() {
     return (
         <section className="w-full px-4 sm:px-6 lg:px-12 max-w-7xl mx-auto">
-            <div className="rounded-2xl bg-gradient-to-br from-retail-dark via-retail-navy to-retail-slate p-6 sm:p-8 lg:p-12 text-white shadow-2xl relative overflow-hidden border border-slate-700">
+            <div className="rounded-2xl bg-linear-to-br from-retail-dark via-retail-navy to-retail-slate p-6 sm:p-8 lg:p-12 text-white shadow-2xl relative overflow-hidden border border-slate-700">
                 <div className="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 sm:gap-8">
                     <div className="max-w-2xl">
                         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-white text-xs font-bold uppercase tracking-wider mb-4 border border-white/15">
@@ -19,7 +19,7 @@ export default function RetailBrochureSection() {
                             workforce optimization models for large retail networks.
                         </p>
                     </div>
-                    <div className="flex-shrink-0 w-full md:w-auto">
+                    <div className="shrink-0 w-full md:w-auto">
 
                         <a href={RETAIL_BROCHURE_PATH}
                             download

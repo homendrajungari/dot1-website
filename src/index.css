@@ -54,6 +54,11 @@
   --color-on-error: #ffffff;
   --color-on-secondary-container: #745f00;
   --color-corporate-red: #9E1B1B;
+  --color-edtech-navy-950: #070d18;
+  --color-edtech-navy-900: #0b1527;
+  --color-edtech-navy-850: #0f1f3d;
+  --color-edtech-navy-800: #142a53;
+  --color-edtech-navy-700: #1c3b74;
 
   /* Border radius */
   --radius-DEFAULT: 0.125rem;
@@ -223,6 +228,7 @@
   --color-retail-gold: #D97706;
   --color-retail-light: #F8FAFC;
   --color-retail-border: #E2E8F0;
+  
 
   --font-display: "Space Grotesk", "Hanken Grotesk", sans-serif;
 
