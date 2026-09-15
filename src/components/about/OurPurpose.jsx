@@ -1,0 +1,96 @@
+import networkImage from "../../assets/img/about-network-topology.jpeg";
+import { ALIGNMENT_PILLARS } from "../../data/aboutData";
+
+export default function OurPurpose() {
+    return (
+        <section className="w-full bg-surface-muted py-20 border-y border-outline-variant/50">
+            <div className="max-w-container-max mx-auto px-4 sm:px-8 lg:px-margin-desktop">
+                <div className="max-w-3xl mb-12">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-secondary-fixed/50 text-on-secondary-fixed font-label-md text-label-md mb-3">
+                        <span className="material-symbols-outlined text-sm">hub</span>
+                        <span>STRATEGIC ALIGNMENT</span>
+                    </div>
+                    <h2 className="font-headline-xl text-headline-xl text-deep-navy font-bold">OUR PURPOSE</h2>
+                    <p className="font-headline-lg text-headline-lg text-secondary font-semibold mt-1">
+                        Aligning People, Processes, and Technology
+                    </p>
+                    <p className="font-body-lg text-body-lg text-on-surface mt-4 leading-relaxed">
+                        Our mission is to help clients "connect the dots" — aligning people, processes, and technology to
+                        drive measurable transformation. Like a "connect the dots" puzzle that reveals a complete picture
+                        when all points align, DOT1 enables organizations to gain clarity, cohesion, and sustainable growth
+                        through end-to-end transformation.
+                    </p>
+                </div>
+
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                    {/* Visual: Strategic Network */}
+                    <div className="lg:col-span-6 rounded-xl overflow-hidden border border-outline-variant/70 institutional-gradient p-2 flex flex-col justify-between shadow-md">
+                        <div className="p-6 border-b border-on-primary/10">
+                            <span className="font-label-md text-label-md text-secondary-fixed uppercase tracking-wider">
+                                Transformation Architecture
+                            </span>
+                            <h3 className="font-headline-lg text-headline-lg text-on-primary font-bold mt-1">
+                                Integrated Node Topology
+                            </h3>
+                            <p className="font-body-md text-body-md text-on-primary-container mt-1">
+                                Synchronizing enterprise assets for predictable corporate agility.
+                            </p>
+                        </div>
+                        <div className="relative flex-1 flex items-center justify-center p-4">
+                            <img
+                                src={networkImage}
+                                alt="Connecting the Dots Strategic Network of People, Process, Technology, and Data"
+                                className="w-full h-auto max-h-80 object-contain rounded-lg"
+                            />
+                        </div>
+                        <div className="p-4 bg-primary-container/80 rounded-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-on-primary font-label-sm text-label-sm">
+                            <span className="flex items-center gap-1.5">
+                                <span className="w-2 h-2 rounded-full bg-secondary-fixed" /> Node Synchronicity
+                            </span>
+                            <span className="flex items-center gap-1.5">
+                                <span className="w-2 h-2 rounded-full bg-corporate-red" /> Zero-Loss Cutover
+                            </span>
+                            <span className="flex items-center gap-1.5">
+                                <span className="w-2 h-2 rounded-full bg-surface-bright" /> Scalable Governance
+                            </span>
+                        </div>
+                    </div>
+
+                    {/* Cards: The 3 Alignment Pillars */}
+                    <div className="lg:col-span-6 flex flex-col justify-between space-y-4">
+                        {ALIGNMENT_PILLARS.map((pillar) => (
+                            <div
+                                key={pillar.title}
+                                className="p-6 md:p-8 rounded-xl bg-surface-container-lowest border border-outline-variant/60 card-shadow card-shadow-hover transition-all flex items-start gap-5"
+                            >
+                                <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 shadow-sm ${pillar.iconBg}`}>
+                                    <span className="material-symbols-outlined text-2xl">{pillar.icon}</span>
+                                </div>
+                                <div>
+                                    <div className="flex items-center gap-2">
+                                        <span className={`font-label-sm text-label-sm font-bold ${pillar.labelColor}`}>{pillar.label}</span>
+                                        <span className="text-outline-variant">•</span>
+                                        <h4 className="font-headline-lg text-headline-lg text-deep-navy font-bold">{pillar.title}</h4>
+                                    </div>
+                                    <p className="font-body-md text-body-md text-on-surface mt-2 leading-relaxed">
+                                        {pillar.description}
+                                    </p>
+                                    <div className="mt-3 flex flex-wrap gap-2">
+                                        {pillar.tags.map((tag) => (
+                                            <span
+                                                key={tag}
+                                                className="px-2.5 py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm"
+                                            >
+                                                {tag}
+                                            </span>
+                                        ))}
+                                    </div>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+}

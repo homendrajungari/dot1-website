@@ -17,6 +17,7 @@ import RetailPage from './pages/industries/RetailPage'
 import EdTech from './pages/industries/EdTech'
 import Automobile from './pages/industries/Automobile'
 import Others from './pages/industries/Others'
+import About from './pages/About'
 
 function App() {
   const [contactOpen, setContactOpen] = useState(false);
@@ -39,6 +40,7 @@ function App() {
             <Route path="/industries/ed-tech" element={<EdTech />} />
             <Route path="/industries/automobile" element={<Automobile />} />
             <Route path="/industries/others" element={<Others />} />
+            <Route path="/about" element={<About />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>

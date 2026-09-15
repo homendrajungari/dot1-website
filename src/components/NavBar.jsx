@@ -20,8 +20,10 @@ const INDUSTRIES_LINKS = [
 ];
 
 const ABOUT_LINKS = [
+  { label: "About Us", path: "/about" },
   { label: "Leadership", path: "/about/leadership" },
-  { label: "Careers", path: "/about/careers" },
+  { label: "Careers", path: "/about/careers" }
+  
 ];
 
 function DesktopDropdown({ label, links }) {

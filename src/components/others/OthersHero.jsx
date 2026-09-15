@@ -17,10 +17,10 @@ export default function OthersHero() {
                                 }`}
                         >
                             {badge.pulse && (
-                                <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-emerald-400 animate-pulse flex-shrink-0" />
+                                <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-emerald-400 animate-pulse shrink-0" />
                             )}
                             {badge.icon && (
-                                <span className="material-symbols-outlined text-xs sm:text-sm flex-shrink-0">
+                                <span className="material-symbols-outlined text-xs sm:text-sm shrink-0">
                                     {badge.icon}
                                 </span>
                             )}
@@ -49,12 +49,12 @@ export default function OthersHero() {
                                 className="bg-primary/70 backdrop-blur-md p-3 sm:p-4 rounded border border-white/10 text-white min-w-0"
                             >
                                 <p
-                                    className={`font-headline-lg text-[1.15rem] sm:text-headline-lg font-bold tracking-tight leading-tight break-words ${metric.highlight ? "text-secondary-fixed" : "text-white"
+                                    className={`font-headline-lg text-[1.15rem] sm:text-headline-lg font-bold tracking-tight leading-tight wrap-break-word ${metric.highlight ? "text-secondary-fixed" : "text-white"
                                         }`}
                                 >
                                     {metric.value}
                                 </p>
-                                <p className="font-label-sm text-label-sm text-surface-variant font-medium mt-1 break-words">
+                                <p className="font-label-sm text-label-sm text-surface-variant font-medium mt-1 wrap-break-word">
                                     {metric.label}
                                 </p>
                             </div>
