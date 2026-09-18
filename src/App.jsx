@@ -20,6 +20,7 @@ import Others from './pages/industries/Others'
 import About from './pages/About'
 import Leadership from './pages/Leadership'
 import Careers from './pages/Careers'
+import Contact from './pages/Contact'
 
 function App() {
   const [contactOpen, setContactOpen] = useState(false);
@@ -45,6 +46,7 @@ function App() {
             <Route path="/about" element={<About />} />
             <Route path="/about/leadership" element={<Leadership />} />
             <Route path="/about/careers" element={<Careers />} />
+            <Route path="/contact" element={<Contact />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
