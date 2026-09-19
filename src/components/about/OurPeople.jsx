@@ -27,7 +27,7 @@ export default function OurPeople() {
                         <img
                             src={teamImage}
                             alt="DOT1 Global Delivery and Consulting Team - Curious Minds, Passionate Doers"
-                            className="w-full h-[420px] sm:h-96 md:h-[480px] lg:h-[540px] object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                            className="w-full h-105 sm:h-96 md:h-120 lg:h-135 object-cover object-center transition-transform duration-500 group-hover:scale-105"
                         />
                     </div>
                     <div className="absolute inset-0 bg-linear-to-t from-deep-navy via-deep-navy/40 to-transparent pointer-events-none" />
