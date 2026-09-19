@@ -25,7 +25,7 @@ export default function TermsHeader() {
                         </span>
                     </div>
 
-                    <h1 className="font-headline-xl text-headline-xl text-primary font-bold tracking-tight text-3xl sm:text-4xl lg:text-[48px] lg:leading-[56px]">
+                    <h1 className="font-headline-xl text-headline-xl text-primary font-bold tracking-tight text-3xl sm:text-4xl lg:text-[48px] lg:leading-14">
                         General Terms and Conditions
                     </h1>
 
@@ -34,7 +34,7 @@ export default function TermsHeader() {
                     </p>
                 </div>
 
-                <div className="flex flex-col sm:flex-row lg:flex-col gap-3 p-5 rounded-lg bg-surface-muted border border-outline-variant/60 min-w-[280px]">
+                <div className="flex flex-col sm:flex-row lg:flex-col gap-3 p-5 rounded-lg bg-surface-muted border border-outline-variant/60 min-w-70">
                     <div>
                         <div className="font-label-sm text-label-sm text-outline uppercase tracking-wider">Jurisdictional Seat</div>
                         <div className="font-label-md text-label-md text-primary font-semibold mt-0.5">Republic of India (Bengaluru)</div>
