@@ -22,6 +22,7 @@ import Leadership from './pages/Leadership'
 import Careers from './pages/Careers'
 import Contact from './pages/Contact'
 import Terms from './pages/Terms'
+import PrivacyStatement from './pages/PrivacyStatement'
 
 
 function App() {
@@ -50,6 +51,7 @@ function App() {
             <Route path="/about/careers" element={<Careers />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/terms" element={<Terms />} />
+            <Route path="/privacy" element={<PrivacyStatement />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
