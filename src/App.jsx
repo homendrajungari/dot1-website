@@ -47,8 +47,8 @@ function App() {
             <Route path="/industries/automobile" element={<Automobile />} />
             <Route path="/industries/others" element={<Others />} />
             <Route path="/about" element={<About />} />
-            <Route path="/about/leadership" element={<Leadership />} />
-            <Route path="/about/careers" element={<Careers />} />
+            <Route path="/leadership" element={<Leadership />} />
+            <Route path="/careers" element={<Careers />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/terms" element={<Terms />} />
             <Route path="/privacy" element={<PrivacyStatement />} />
