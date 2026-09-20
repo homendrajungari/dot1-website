@@ -1,5 +1,5 @@
-import { Link } from "react-router-dom";
 import { CAPABILITY_BADGES, HERO_METRICS } from "../../data/sapServicesData";
+import sapgoldpartner from "../../assets/img/sapGoldPartner.png"
 
 export default function SapHeroSection() {
     return (
@@ -63,7 +63,7 @@ export default function SapHeroSection() {
                                     <img
                                         alt="SAP Gold Partner Logo"
                                         className="h-auto w-full object-contain"
-                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn76k5QO1bRWUH0bz7bdXUdKhIspGee7E3UCPssKOWr4UtH7fNDF2kRtq8Ndp3DBJhAsj2c68mxrzE98HpZqtyMy9UMLq0N_wy_3BSX_G0CU9dTc4A4jnPl1p79n7z3LFIYDEm0Pb6Usjr_rU-Co19wy26jttGjkmW8BgzXZY0rQlDBxBRQyrNRdU7jU3b6w-DoogJxh-pwRDGbTgrJACqUtITuLc-mVqMkgOj3VHXqVyXuE4_hInhnRYWDvZFTDzJV2s"
+                                        src={sapgoldpartner}
                                     />
                                 </div>
                                 <div className="px-2.5 py-1 bg-secondary-container/30 border border-secondary text-on-secondary-container rounded font-label-sm text-label-sm font-semibold uppercase tracking-wider">

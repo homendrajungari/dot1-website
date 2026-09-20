@@ -1,4 +1,5 @@
 import digital from "../../assets/img/digital.jpeg"
+import sapgoldparnter from "../../assets/img/sapGoldPartner.png"
 
 export default function DigitalTransformationSection() {
   return (
@@ -41,7 +42,7 @@ export default function DigitalTransformationSection() {
                   <img
                     alt="SAP Gold Partner Accredited Logo"
                     className="h-12 w-auto object-contain"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZTfM_zbbKoMHBGvjJ1JqMlqf7xWuJHn3umrhrwRcpCeVRQFBusWtEq_EioavXeIziQSxD_qCsi53-moj9WalZ_vAEnCWgjxowQDtVszfoiRqgNaxL7uZdvIafz4EwQFHibW7OyOiYGahPDjfR3Iu5lGdx7PC_vCyZTp9X_dhyPpUUUT3M016wi_T-CEmXZJJQwIVN7X7x-DcxfNNjO9Kwj_fUi2oZn2dZSL6BdSp0yjBiRAyLUSHFjWYYj-EAiIiN5To"
+                    src={sapgoldparnter}
                   />
                 </div>
                 <div className="space-y-1">

@@ -1,3 +1,6 @@
+import sapgoldpartner from "../../assets/img/sapGoldPartner.png"
+
+
 export default function SapPartnerBanner() {
     return (
         <section className="py-12 bg-surface-container-low border-b border-outline-variant/40">
@@ -8,7 +11,7 @@ export default function SapPartnerBanner() {
                             <img
                                 alt="SAP Gold Partner"
                                 className="h-16 md:h-20 w-auto object-contain"
-                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVnKkc4uAn5oBIzkVJYPidk9-4lcZ6rC4_OmfuLKarCIDvOZBnwxMckKS2EmXAWlwQEALsvM1dcljFJHW7co59blN_vrp5-GvhX-JoNJTtZF8587q9QmbrH_Or3zNgIApOix0JsDmacRh_0mhXPRQG6bgAUyPb9RkW5A3MHtvD9g5sCCMxje181YUDSH3B-bh-ImEPZnkXMU9oymQqA_jWnCjB2LJMpbCiGafBptQVuEyjhgWpgftPua-Jnm0ohyukiLA"
+                                src={sapgoldpartner}
                             />
                         </div>
                         <div>

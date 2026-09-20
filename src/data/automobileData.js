@@ -1,6 +1,6 @@
-// Hero image (swap for a local ES import once downloaded to src/assets/img/)
-
 import automobileHeroImage from "../assets/img/automobile-hero.jpeg";
+import skoda from "../assets/img/automobile/Skoda Volkswagen Logo.png"
+import toyota from "../assets/img/automobile/Toyota Logo.png"
 
 export const HERO_IMAGE_URL = automobileHeroImage;
 
@@ -73,8 +73,7 @@ export const PRACTICE_PILLARS = [
 export const FLAGSHIP_CLIENTS = [
     {
         id: "skoda-vw",
-        logoUrl:
-            "https://lh3.googleusercontent.com/aida-public/AB6AXuDi0ULMyA0wZiRr__7uwh3QPAZ3AqDrrVJZnkZalVsCwP5eFooftjHe2lfQmrqrkslohR6oxI1km0o_ruirlecVvWNmCf_Z4yYgyvWsMp1VxelvVIdp08DbBBSuBpdRSSBSlLrqeh9WyERhDPWagh1zYaCOFD8-CqWKtHdxZ5MulXlC_GQG_k7FG9srk1I73wA0ZjrVk-KPVtLgxgp5Ezjp-LpCqTT1jQYkjZKqRZ7E6CMXBZluIK6oVg",
+        logoUrl: skoda,
         logoAlt: "Škoda Volkswagen Group",
         badge: "GLOBAL AUTOMOTIVE LEADER • ONE SAP S/4HANA",
         summary:
@@ -92,7 +91,7 @@ export const FLAGSHIP_CLIENTS = [
     {
         id: "toyota",
         logoUrl:
-            "https://lh3.googleusercontent.com/aida-public/AB6AXuAYprbFZhrjY33DR5JRQlJt4lwhAHM3SuS27upFQGQ2R33GydKX8VRaA33jUoxc5XQKEZUYlw4jfomT4zATxv6RRhdDn1TaGXb8bBdTpjfzZi859RW3xTf0Gu-t98hFssiXT8w5NZr45XY1Nx_fXNCuEuTQmy4ZbuXBWV8eX9oksh8_BHsXAh2_u0_AZLCak50Jk1l3EScMF6QDhk8heK4x0VbYSzLSryauNQwfwz-Osv_MaSocaeSoIQ",
+            toyota,
         logoAlt: "Toyota Corporate Logo",
         badge: "GLOBAL AUTOMOTIVE LEADER • UKG WFM & AMS",
         summary:
