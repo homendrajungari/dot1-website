@@ -1,4 +1,4 @@
-import teamImage from "../../assets/img/OurPeople.jpg";
+import teamImage from "../../assets/img/OurPeople.JPG";
 import { PEOPLE_INFO_CARDS } from "../../data/aboutData";
 
 export default function OurPeople() {
