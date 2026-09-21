@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import { NavLink, Link } from "react-router-dom";
 import logo from "../assets/img/Dot1-logo.png";
 import logo1 from "../assets/img/anderson-logo.png";
@@ -22,8 +22,7 @@ const INDUSTRIES_LINKS = [
 const ABOUT_LINKS = [
   { label: "About Us", path: "/about" },
   { label: "Leadership", path: "/leadership" },
-  { label: "Careers", path: "/careers" }
-  
+  { label: "Careers", path: "/careers" },
 ];
 
 function DesktopDropdown({ label, links }) {
@@ -55,7 +54,7 @@ function DesktopDropdown({ label, links }) {
   );
 }
 
-function MobileDropdown({ id, label, links, openId, setOpenId }) {
+function MobileDropdown({ id, label, links, openId, setOpenId, onLinkClick }) {
   const isOpen = openId === id;
 
   return (
@@ -78,6 +77,7 @@ function MobileDropdown({ id, label, links, openId, setOpenId }) {
             <NavLink
               key={link.path}
               to={link.path}
+              onClick={onLinkClick}
               className={({ isActive }) =>
                 `block py-2 font-label-md text-label-md transition-colors ${isActive ? "text-corporate-red font-semibold" : "text-on-surface hover:text-corporate-red"
                 }`
@@ -96,20 +96,46 @@ export default function NavBar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [openMobileDropdown, setOpenMobileDropdown] = useState(null);
 
+  // A ref pointing at the whole <nav> element, so we can check
+  // "did the click happen inside this element or outside it?"
+  const navRef = useRef(null);
+
+  // Called by any nav link when clicked (mobile) — closes everything.
+  const closeMobileMenu = () => {
+    setMobileMenuOpen(false);
+    setOpenMobileDropdown(null);
+  };
+
+  // Click-outside-to-close.
+  useEffect(() => {
+    function handleClickOutside(event) {
+      // navRef.current is the actual <nav> DOM node.
+      // .contains(event.target) asks: "is the clicked element
+      // somewhere inside this nav?" If not, close the menu.
+      if (navRef.current && !navRef.current.contains(event.target)) {
+        setMobileMenuOpen(false);
+        setOpenMobileDropdown(null);
+      }
+    }
+
+    document.addEventListener("mousedown", handleClickOutside);
+    // Cleanup: remove the listener when NavBar unmounts,
+    // so we don't leak listeners or double-attach them.
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
+
   return (
-    // MOBILE-FIRST BASE: fixed top bar, no assumptions about width beyond 100%
-    <nav className="bg-surface dark:bg-primary-container border-b border-outline-variant dark:border-primary shadow-sm dark:shadow-none sticky top-0 z-50 w-full transition-all duration-300">
-      {/* Base height = mobile (h-16). Grows only at md/lg. */}
+    <nav
+      ref={navRef}
+      className="bg-surface dark:bg-primary-container border-b border-outline-variant dark:border-primary shadow-sm dark:shadow-none sticky top-0 z-50 w-full transition-all duration-300"
+    >
       <div className="flex items-center justify-between w-full px-4 md:px-margin-desktop max-w-container-max mx-auto h-16 md:h-18">
-        {/* Base gap = tight mobile spacing. Widens at sm. */}
         <Link to="/" className="flex items-center gap-2 sm:gap-3 shrink-0 cursor-pointer hover:opacity-80 transition-opacity">
-          {/* Base logo size = smallest, mobile default. Scales up per breakpoint. */}
           <img
             className="h-10 sm:h-12 md:h-14 lg:h-16 w-auto object-contain"
             src={logo}
             alt="DOT1 Logo"
           />
-          {/* Divider hidden by default (mobile) — only shown once there's room, at md+ */}
           <div className="hidden md:block border-l border-outline-variant h-8 mx-1" />
           <img
             alt="Andersen Consulting Member"
@@ -118,7 +144,6 @@ export default function NavBar() {
           />
         </Link>
 
-        {/* Desktop nav links: hidden by default (mobile base), shown only at lg+ */}
         <div className="hidden lg:flex items-center justify-center ml-3 h-full space-x-8">
           <NavLink
             to="/"
@@ -148,7 +173,6 @@ export default function NavBar() {
           </NavLink>
         </div>
 
-        {/* Hamburger: visible by default (mobile base), hidden once desktop nav takes over at lg+ */}
         <div className="flex items-center gap-4 lg:hidden">
           <button
             aria-label="Toggle Menu"
@@ -162,7 +186,6 @@ export default function NavBar() {
         </div>
       </div>
 
-      {/* Mobile dropdown menu: base behavior only, irrelevant at lg+ since hamburger is hidden there */}
       <div
         className="bg-surface w-full border-t border-outline-variant absolute top-full left-0 shadow-lg lg:hidden overflow-hidden transition-[max-height] duration-300 ease-in-out"
         style={{ maxHeight: mobileMenuOpen ? "1000px" : "0px" }}
@@ -171,6 +194,7 @@ export default function NavBar() {
           <NavLink
             to="/"
             end
+            onClick={closeMobileMenu}
             className={({ isActive }) =>
               `block py-3 font-label-md text-label-md pl-4 ${isActive
                 ? "text-corporate-red font-bold border-l-4 border-corporate-red bg-surface-container-low"
@@ -186,6 +210,7 @@ export default function NavBar() {
             links={SERVICES_LINKS}
             openId={openMobileDropdown}
             setOpenId={setOpenMobileDropdown}
+            onLinkClick={closeMobileMenu}
           />
           <MobileDropdown
             id="industries"
@@ -193,6 +218,7 @@ export default function NavBar() {
             links={INDUSTRIES_LINKS}
             openId={openMobileDropdown}
             setOpenId={setOpenMobileDropdown}
+            onLinkClick={closeMobileMenu}
           />
           <MobileDropdown
             id="about"
@@ -200,9 +226,11 @@ export default function NavBar() {
             links={ABOUT_LINKS}
             openId={openMobileDropdown}
             setOpenId={setOpenMobileDropdown}
+            onLinkClick={closeMobileMenu}
           />
           <NavLink
             to="/contact"
+            onClick={closeMobileMenu}
             className={({ isActive }) =>
               `block py-3 font-label-md text-label-md pl-4 ${isActive ? "text-corporate-red font-bold" : "text-on-surface font-medium hover:text-corporate-red"
               }`
