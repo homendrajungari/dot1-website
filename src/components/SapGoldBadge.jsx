@@ -99,6 +99,7 @@ export default function SapGoldBadge({ contactOpen }) {
           </div>
           <Link
             to="/services/sap"
+            onClick={() => setIsOpen(false)}
             className="inline-flex items-center gap-1 text-xs font-semibold text-amber-400 hover:text-amber-300 hover:underline transition-all"
           >
             Explore SAP Practice

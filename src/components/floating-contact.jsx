@@ -107,6 +107,7 @@ export default function FloatingContact({ isOpen, setIsOpen }) {
 
                         <Link
                             to="/contact"
+                            onClick={() => setIsOpen(false)}
                             className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-linear-to-r from-red-600 to-red-700 hover:from-red-500 hover:to-red-600 text-white font-medium text-xs tracking-wide shadow-lg shadow-red-900/30 transition-all duration-200 active:scale-[0.98]"
                         >
                             <span>Schedule Consultation / Full Inquiry</span>
